@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+     background: #0f172a;
+    height: 100vh;
+}
+
+.app{
+    background-color: #1e293b;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    width: 380px;
+    margin: 130px auto;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+}
+input{
+    padding: 8px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #f1f5f9;
+    text-align: center;
+    outline: none;
+    transition: 0.3s ease;
+}
+input::placeholder{
+    color: #64748b;
+}
+
+input:focus{
+    border-color: #FFFF;
+    box-shadow:  0 0 0 3px rgba(124, 58, 237, 0.2);
+}
+
+h1{
+    color: #f1f5f9;
+    text-align: center;
+    font-weight: 600;
+    margin: 22px;
+    letter-spacing: 0.5px;
+}
+
+label{
+    font-size: 18px;
+    color: #cbd5e1;
+
+}
+.botoes{
+    display: flex;
+    gap: 10px;
+    
+}
+
+.botoes button{
+    /* color: #2b44b6; */
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.botao-1{
+    background: #7c3aed;
+    color: #FFF;
+}
+
+.botao-1:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.4);
+}
+.botao-2{
+    background: #7c3aed;
+    color: #e2e8f0;
+}
+
+.botao-2:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.4);
+}
+
+
+
+span{
+    font-size: 15px;
+    color: #e2e8f0;
+    text-align: center;
+}
